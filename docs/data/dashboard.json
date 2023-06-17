@@ -1,0 +1,4397 @@
+{
+  "seed": 42,
+  "best_k": 8,
+  "k_diagnostics": [
+    {
+      "k": 2,
+      "inertia": 258.48,
+      "silhouette": 0.2808
+    },
+    {
+      "k": 3,
+      "inertia": 194.53,
+      "silhouette": 0.2813
+    },
+    {
+      "k": 4,
+      "inertia": 140.49,
+      "silhouette": 0.3564
+    },
+    {
+      "k": 5,
+      "inertia": 113.59,
+      "silhouette": 0.3644
+    },
+    {
+      "k": 6,
+      "inertia": 92.98,
+      "silhouette": 0.3784
+    },
+    {
+      "k": 7,
+      "inertia": 77.17,
+      "silhouette": 0.375
+    },
+    {
+      "k": 8,
+      "inertia": 66.98,
+      "silhouette": 0.385
+    }
+  ],
+  "customers": [
+    {
+      "customer_id": "C001",
+      "x": 14.64,
+      "y": 82.23,
+      "demand": 27,
+      "region_hint": 0,
+      "segment": 6
+    },
+    {
+      "customer_id": "C002",
+      "x": 61.7,
+      "y": 25.15,
+      "demand": 29,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C003",
+      "x": 77.38,
+      "y": 32.98,
+      "demand": 17,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C004",
+      "x": 34.05,
+      "y": 32.74,
+      "demand": 27,
+      "region_hint": 2,
+      "segment": 7
+    },
+    {
+      "customer_id": "C005",
+      "x": 25.04,
+      "y": 22.07,
+      "demand": 33,
+      "region_hint": 2,
+      "segment": 3
+    },
+    {
+      "customer_id": "C006",
+      "x": 57.29,
+      "y": 50.37,
+      "demand": 20,
+      "region_hint": 4,
+      "segment": 0
+    },
+    {
+      "customer_id": "C007",
+      "x": 11.16,
+      "y": 64.37,
+      "demand": 24,
+      "region_hint": 0,
+      "segment": 6
+    },
+    {
+      "customer_id": "C008",
+      "x": 68.18,
+      "y": 32.23,
+      "demand": 25,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C009",
+      "x": 75.21,
+      "y": 81.87,
+      "demand": 30,
+      "region_hint": 1,
+      "segment": 4
+    },
+    {
+      "customer_id": "C010",
+      "x": 18.37,
+      "y": 75.35,
+      "demand": 25,
+      "region_hint": 0,
+      "segment": 6
+    },
+    {
+      "customer_id": "C011",
+      "x": 33.32,
+      "y": 23.37,
+      "demand": 38,
+      "region_hint": 2,
+      "segment": 3
+    },
+    {
+      "customer_id": "C012",
+      "x": 53.88,
+      "y": 46.37,
+      "demand": 23,
+      "region_hint": 4,
+      "segment": 0
+    },
+    {
+      "customer_id": "C013",
+      "x": 72.91,
+      "y": 24.76,
+      "demand": 27,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C014",
+      "x": 65.84,
+      "y": 32.14,
+      "demand": 25,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C015",
+      "x": 72.01,
+      "y": 28.11,
+      "demand": 18,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C016",
+      "x": 80.09,
+      "y": 31.8,
+      "demand": 36,
+      "region_hint": 3,
+      "segment": 2
+    },
+    {
+      "customer_id": "C017",
+      "x": 33.66,
+      "y": 25.16,
+      "demand": 20,
+      "region_hint": 2,
+      "segment": 7
+    },
+    {
+      "customer_id": "C018",
+      "x": 18.4,
+      "y": 73.32,
+      "demand": 22,
+      "region_hint": 0,
+      "segment": 6
+    },
+    {
+      "customer_id": "C019",
+      "x": 35.66,
+      "y": 39.7,
+      "demand": 40,
+      "region_hint": 4,
+      "segment": 3
+    },
+    {
+      "customer_id": "C020",
+      "x": 16.76,
+      "y": 17.52,
+      "demand": 46,
+      "region_hint": 2,
+      "segment": 3
+    },
+    {
+      "customer_id": "C021",
+      "x": 31.4,
+      "y": 18.3,
+      "demand": 36,
+      "region_hint": 2,
+      "segment": 3
+    },
+    {
+      "customer_id": "C022",
+      "x": 70.79,
+      "y": 87.04,
+      "demand": 44,
+      "region_hint": 1,
+      "segment": 4
+    },
+    {
+      "customer_id": "C023",
+      "x": 18.97,
+      "y": 80.27,
+      "demand": 42,
+      "region_hint": 0,
+      "segment": 1
+    },
+    {
+      "customer_id": "C024",
+      "x": 42.06,
+      "y": 50.25,
+      "demand": 29,
+      "region_hint": 4,
+      "segment": 0
+    },
+    {
+      "customer_id": "C025",
+      "x": 67.92,
+      "y": 25.12,
+      "demand": 39,
+      "region_hint": 3,
+      "segment": 2
+    },
+    {
+      "customer_id": "C026",
+      "x": 83.14,
+      "y": 13.32,
+      "demand": 23,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C027",
+      "x": 31.69,
+      "y": 28.02,
+      "demand": 28,
+      "region_hint": 2,
+      "segment": 7
+    },
+    {
+      "customer_id": "C028",
+      "x": 44.95,
+      "y": 39.71,
+      "demand": 31,
+      "region_hint": 4,
+      "segment": 0
+    },
+    {
+      "customer_id": "C029",
+      "x": 28.61,
+      "y": 21.5,
+      "demand": 46,
+      "region_hint": 2,
+      "segment": 3
+    },
+    {
+      "customer_id": "C030",
+      "x": 29.98,
+      "y": 26.19,
+      "demand": 42,
+      "region_hint": 2,
+      "segment": 3
+    },
+    {
+      "customer_id": "C031",
+      "x": 41.62,
+      "y": 23.97,
+      "demand": 29,
+      "region_hint": 2,
+      "segment": 7
+    },
+    {
+      "customer_id": "C032",
+      "x": 65.3,
+      "y": 77.52,
+      "demand": 35,
+      "region_hint": 1,
+      "segment": 4
+    },
+    {
+      "customer_id": "C033",
+      "x": 23.87,
+      "y": 85.55,
+      "demand": 19,
+      "region_hint": 0,
+      "segment": 6
+    },
+    {
+      "customer_id": "C034",
+      "x": 35.1,
+      "y": 29.03,
+      "demand": 40,
+      "region_hint": 2,
+      "segment": 3
+    },
+    {
+      "customer_id": "C035",
+      "x": 62.44,
+      "y": 41.9,
+      "demand": 31,
+      "region_hint": 4,
+      "segment": 2
+    },
+    {
+      "customer_id": "C036",
+      "x": 16.56,
+      "y": 66.12,
+      "demand": 31,
+      "region_hint": 0,
+      "segment": 1
+    },
+    {
+      "customer_id": "C037",
+      "x": 46.69,
+      "y": 40.3,
+      "demand": 39,
+      "region_hint": 4,
+      "segment": 3
+    },
+    {
+      "customer_id": "C038",
+      "x": 55.4,
+      "y": 50.11,
+      "demand": 34,
+      "region_hint": 4,
+      "segment": 2
+    },
+    {
+      "customer_id": "C039",
+      "x": 61.5,
+      "y": 67.37,
+      "demand": 14,
+      "region_hint": 1,
+      "segment": 0
+    },
+    {
+      "customer_id": "C040",
+      "x": 78.66,
+      "y": 35.12,
+      "demand": 22,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C041",
+      "x": 38.97,
+      "y": 96.0,
+      "demand": 18,
+      "region_hint": 0,
+      "segment": 6
+    },
+    {
+      "customer_id": "C042",
+      "x": 79.52,
+      "y": 19.59,
+      "demand": 38,
+      "region_hint": 3,
+      "segment": 2
+    },
+    {
+      "customer_id": "C043",
+      "x": 57.88,
+      "y": 30.28,
+      "demand": 13,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C044",
+      "x": 67.09,
+      "y": 72.47,
+      "demand": 19,
+      "region_hint": 1,
+      "segment": 0
+    },
+    {
+      "customer_id": "C045",
+      "x": 16.8,
+      "y": 72.8,
+      "demand": 33,
+      "region_hint": 0,
+      "segment": 1
+    },
+    {
+      "customer_id": "C046",
+      "x": 59.06,
+      "y": 53.33,
+      "demand": 37,
+      "region_hint": 4,
+      "segment": 2
+    },
+    {
+      "customer_id": "C047",
+      "x": 26.65,
+      "y": 17.2,
+      "demand": 30,
+      "region_hint": 2,
+      "segment": 7
+    },
+    {
+      "customer_id": "C048",
+      "x": 35.77,
+      "y": 47.87,
+      "demand": 42,
+      "region_hint": 4,
+      "segment": 3
+    },
+    {
+      "customer_id": "C049",
+      "x": 75.54,
+      "y": 43.03,
+      "demand": 45,
+      "region_hint": 3,
+      "segment": 2
+    },
+    {
+      "customer_id": "C050",
+      "x": 77.11,
+      "y": 36.35,
+      "demand": 16,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C051",
+      "x": 71.76,
+      "y": 17.93,
+      "demand": 46,
+      "region_hint": 3,
+      "segment": 2
+    },
+    {
+      "customer_id": "C052",
+      "x": 13.8,
+      "y": 67.84,
+      "demand": 34,
+      "region_hint": 0,
+      "segment": 1
+    },
+    {
+      "customer_id": "C053",
+      "x": 92.09,
+      "y": 69.02,
+      "demand": 34,
+      "region_hint": 1,
+      "segment": 4
+    },
+    {
+      "customer_id": "C054",
+      "x": 35.13,
+      "y": 18.33,
+      "demand": 15,
+      "region_hint": 2,
+      "segment": 7
+    },
+    {
+      "customer_id": "C055",
+      "x": 35.92,
+      "y": 29.27,
+      "demand": 34,
+      "region_hint": 2,
+      "segment": 3
+    },
+    {
+      "customer_id": "C056",
+      "x": 20.67,
+      "y": 73.65,
+      "demand": 38,
+      "region_hint": 0,
+      "segment": 1
+    },
+    {
+      "customer_id": "C057",
+      "x": 22.43,
+      "y": 29.79,
+      "demand": 32,
+      "region_hint": 2,
+      "segment": 3
+    },
+    {
+      "customer_id": "C058",
+      "x": 18.13,
+      "y": 63.58,
+      "demand": 15,
+      "region_hint": 0,
+      "segment": 6
+    },
+    {
+      "customer_id": "C059",
+      "x": 65.14,
+      "y": 29.47,
+      "demand": 30,
+      "region_hint": 3,
+      "segment": 2
+    },
+    {
+      "customer_id": "C060",
+      "x": 89.42,
+      "y": 29.36,
+      "demand": 45,
+      "region_hint": 3,
+      "segment": 2
+    },
+    {
+      "customer_id": "C061",
+      "x": 48.99,
+      "y": 54.43,
+      "demand": 38,
+      "region_hint": 4,
+      "segment": 2
+    },
+    {
+      "customer_id": "C062",
+      "x": 87.1,
+      "y": 29.86,
+      "demand": 16,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C063",
+      "x": 70.51,
+      "y": 85.4,
+      "demand": 46,
+      "region_hint": 1,
+      "segment": 4
+    },
+    {
+      "customer_id": "C064",
+      "x": 53.64,
+      "y": 65.05,
+      "demand": 46,
+      "region_hint": 4,
+      "segment": 4
+    },
+    {
+      "customer_id": "C065",
+      "x": 29.56,
+      "y": 15.59,
+      "demand": 18,
+      "region_hint": 2,
+      "segment": 7
+    },
+    {
+      "customer_id": "C066",
+      "x": 62.37,
+      "y": 90.03,
+      "demand": 40,
+      "region_hint": 1,
+      "segment": 4
+    },
+    {
+      "customer_id": "C067",
+      "x": 64.65,
+      "y": 50.47,
+      "demand": 26,
+      "region_hint": 4,
+      "segment": 0
+    },
+    {
+      "customer_id": "C068",
+      "x": 70.74,
+      "y": 88.42,
+      "demand": 33,
+      "region_hint": 1,
+      "segment": 4
+    },
+    {
+      "customer_id": "C069",
+      "x": 12.59,
+      "y": 66.39,
+      "demand": 28,
+      "region_hint": 0,
+      "segment": 6
+    },
+    {
+      "customer_id": "C070",
+      "x": 33.47,
+      "y": 22.65,
+      "demand": 40,
+      "region_hint": 2,
+      "segment": 3
+    },
+    {
+      "customer_id": "C071",
+      "x": 75.96,
+      "y": 26.61,
+      "demand": 47,
+      "region_hint": 3,
+      "segment": 2
+    },
+    {
+      "customer_id": "C072",
+      "x": 24.87,
+      "y": 85.96,
+      "demand": 40,
+      "region_hint": 0,
+      "segment": 1
+    },
+    {
+      "customer_id": "C073",
+      "x": 28.77,
+      "y": 31.47,
+      "demand": 45,
+      "region_hint": 2,
+      "segment": 3
+    },
+    {
+      "customer_id": "C074",
+      "x": 4.57,
+      "y": 73.59,
+      "demand": 46,
+      "region_hint": 0,
+      "segment": 1
+    },
+    {
+      "customer_id": "C075",
+      "x": 68.83,
+      "y": 17.64,
+      "demand": 15,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C076",
+      "x": 20.54,
+      "y": 23.16,
+      "demand": 21,
+      "region_hint": 2,
+      "segment": 7
+    },
+    {
+      "customer_id": "C077",
+      "x": 81.79,
+      "y": 64.73,
+      "demand": 37,
+      "region_hint": 1,
+      "segment": 4
+    },
+    {
+      "customer_id": "C078",
+      "x": 74.26,
+      "y": 71.88,
+      "demand": 33,
+      "region_hint": 1,
+      "segment": 4
+    },
+    {
+      "customer_id": "C079",
+      "x": 25.21,
+      "y": 34.52,
+      "demand": 13,
+      "region_hint": 2,
+      "segment": 7
+    },
+    {
+      "customer_id": "C080",
+      "x": 80.57,
+      "y": 39.37,
+      "demand": 15,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C081",
+      "x": 48.69,
+      "y": 46.08,
+      "demand": 30,
+      "region_hint": 4,
+      "segment": 0
+    },
+    {
+      "customer_id": "C082",
+      "x": 26.1,
+      "y": 28.06,
+      "demand": 34,
+      "region_hint": 2,
+      "segment": 3
+    },
+    {
+      "customer_id": "C083",
+      "x": 23.5,
+      "y": 64.78,
+      "demand": 18,
+      "region_hint": 0,
+      "segment": 6
+    },
+    {
+      "customer_id": "C084",
+      "x": 50.77,
+      "y": 53.94,
+      "demand": 18,
+      "region_hint": 4,
+      "segment": 0
+    },
+    {
+      "customer_id": "C085",
+      "x": 96.0,
+      "y": 43.95,
+      "demand": 16,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C086",
+      "x": 68.75,
+      "y": 25.56,
+      "demand": 32,
+      "region_hint": 3,
+      "segment": 2
+    },
+    {
+      "customer_id": "C087",
+      "x": 9.56,
+      "y": 68.98,
+      "demand": 12,
+      "region_hint": 0,
+      "segment": 6
+    },
+    {
+      "customer_id": "C088",
+      "x": 76.68,
+      "y": 86.25,
+      "demand": 32,
+      "region_hint": 1,
+      "segment": 4
+    },
+    {
+      "customer_id": "C089",
+      "x": 69.8,
+      "y": 22.44,
+      "demand": 29,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C090",
+      "x": 31.75,
+      "y": 50.62,
+      "demand": 28,
+      "region_hint": 4,
+      "segment": 0
+    },
+    {
+      "customer_id": "C091",
+      "x": 18.97,
+      "y": 21.5,
+      "demand": 36,
+      "region_hint": 2,
+      "segment": 3
+    },
+    {
+      "customer_id": "C092",
+      "x": 42.55,
+      "y": 51.2,
+      "demand": 30,
+      "region_hint": 4,
+      "segment": 0
+    },
+    {
+      "customer_id": "C093",
+      "x": 35.06,
+      "y": 39.53,
+      "demand": 38,
+      "region_hint": 4,
+      "segment": 3
+    },
+    {
+      "customer_id": "C094",
+      "x": 92.1,
+      "y": 65.06,
+      "demand": 39,
+      "region_hint": 1,
+      "segment": 4
+    },
+    {
+      "customer_id": "C095",
+      "x": 40.68,
+      "y": 67.61,
+      "demand": 45,
+      "region_hint": 4,
+      "segment": 1
+    },
+    {
+      "customer_id": "C096",
+      "x": 96.0,
+      "y": 66.04,
+      "demand": 40,
+      "region_hint": 1,
+      "segment": 4
+    },
+    {
+      "customer_id": "C097",
+      "x": 70.87,
+      "y": 78.9,
+      "demand": 30,
+      "region_hint": 1,
+      "segment": 4
+    },
+    {
+      "customer_id": "C098",
+      "x": 90.69,
+      "y": 19.61,
+      "demand": 29,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C099",
+      "x": 73.92,
+      "y": 34.61,
+      "demand": 20,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C100",
+      "x": 25.7,
+      "y": 70.8,
+      "demand": 33,
+      "region_hint": 0,
+      "segment": 1
+    },
+    {
+      "customer_id": "C101",
+      "x": 48.86,
+      "y": 40.31,
+      "demand": 17,
+      "region_hint": 4,
+      "segment": 0
+    },
+    {
+      "customer_id": "C102",
+      "x": 19.98,
+      "y": 71.74,
+      "demand": 45,
+      "region_hint": 0,
+      "segment": 1
+    },
+    {
+      "customer_id": "C103",
+      "x": 51.97,
+      "y": 47.28,
+      "demand": 42,
+      "region_hint": 4,
+      "segment": 2
+    },
+    {
+      "customer_id": "C104",
+      "x": 26.01,
+      "y": 82.61,
+      "demand": 16,
+      "region_hint": 0,
+      "segment": 6
+    },
+    {
+      "customer_id": "C105",
+      "x": 77.32,
+      "y": 30.99,
+      "demand": 40,
+      "region_hint": 3,
+      "segment": 2
+    },
+    {
+      "customer_id": "C106",
+      "x": 76.45,
+      "y": 28.0,
+      "demand": 16,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C107",
+      "x": 69.87,
+      "y": 30.69,
+      "demand": 37,
+      "region_hint": 3,
+      "segment": 2
+    },
+    {
+      "customer_id": "C108",
+      "x": 75.17,
+      "y": 45.79,
+      "demand": 15,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C109",
+      "x": 41.37,
+      "y": 29.28,
+      "demand": 29,
+      "region_hint": 2,
+      "segment": 7
+    },
+    {
+      "customer_id": "C110",
+      "x": 69.51,
+      "y": 18.54,
+      "demand": 35,
+      "region_hint": 3,
+      "segment": 2
+    },
+    {
+      "customer_id": "C111",
+      "x": 84.12,
+      "y": 78.23,
+      "demand": 38,
+      "region_hint": 1,
+      "segment": 4
+    },
+    {
+      "customer_id": "C112",
+      "x": 80.08,
+      "y": 13.17,
+      "demand": 27,
+      "region_hint": 3,
+      "segment": 5
+    },
+    {
+      "customer_id": "C113",
+      "x": 35.88,
+      "y": 29.86,
+      "demand": 45,
+      "region_hint": 2,
+      "segment": 3
+    },
+    {
+      "customer_id": "C114",
+      "x": 18.56,
+      "y": 21.99,
+      "demand": 39,
+      "region_hint": 2,
+      "segment": 3
+    },
+    {
+      "customer_id": "C115",
+      "x": 30.24,
+      "y": 26.45,
+      "demand": 19,
+      "region_hint": 2,
+      "segment": 7
+    },
+    {
+      "customer_id": "C116",
+      "x": 25.52,
+      "y": 25.12,
+      "demand": 36,
+      "region_hint": 2,
+      "segment": 3
+    },
+    {
+      "customer_id": "C117",
+      "x": 19.86,
+      "y": 75.3,
+      "demand": 38,
+      "region_hint": 0,
+      "segment": 1
+    },
+    {
+      "customer_id": "C118",
+      "x": 34.51,
+      "y": 52.18,
+      "demand": 24,
+      "region_hint": 0,
+      "segment": 0
+    },
+    {
+      "customer_id": "C119",
+      "x": 71.99,
+      "y": 77.5,
+      "demand": 38,
+      "region_hint": 1,
+      "segment": 4
+    },
+    {
+      "customer_id": "C120",
+      "x": 24.52,
+      "y": 70.84,
+      "demand": 44,
+      "region_hint": 0,
+      "segment": 1
+    }
+  ],
+  "branches": [
+    {
+      "branch_id": "B01",
+      "name": "Northgate",
+      "x": 20.0,
+      "y": 75.0,
+      "fixed_cost": 6978.0,
+      "capacity": 1430
+    },
+    {
+      "branch_id": "B02",
+      "name": "Westside Hub",
+      "x": 30.0,
+      "y": 68.0,
+      "fixed_cost": 6792.0,
+      "capacity": 1023
+    },
+    {
+      "branch_id": "B03",
+      "name": "Northeast Plaza",
+      "x": 72.0,
+      "y": 78.0,
+      "fixed_cost": 6357.0,
+      "capacity": 993
+    },
+    {
+      "branch_id": "B04",
+      "name": "Highland Park",
+      "x": 80.0,
+      "y": 68.0,
+      "fixed_cost": 5119.0,
+      "capacity": 1418
+    },
+    {
+      "branch_id": "B05",
+      "name": "Southpoint",
+      "x": 24.0,
+      "y": 24.0,
+      "fixed_cost": 6903.0,
+      "capacity": 1227
+    },
+    {
+      "branch_id": "B06",
+      "name": "Riverbend",
+      "x": 36.0,
+      "y": 32.0,
+      "fixed_cost": 5438.0,
+      "capacity": 1168
+    },
+    {
+      "branch_id": "B07",
+      "name": "Eastgate",
+      "x": 74.0,
+      "y": 26.0,
+      "fixed_cost": 6009.0,
+      "capacity": 1318
+    },
+    {
+      "branch_id": "B08",
+      "name": "Harbor View",
+      "x": 82.0,
+      "y": 36.0,
+      "fixed_cost": 5269.0,
+      "capacity": 1141
+    },
+    {
+      "branch_id": "B09",
+      "name": "Midtown Central",
+      "x": 50.0,
+      "y": 52.0,
+      "fixed_cost": 5264.0,
+      "capacity": 1013
+    },
+    {
+      "branch_id": "B10",
+      "name": "Crossroads",
+      "x": 52.0,
+      "y": 36.0,
+      "fixed_cost": 4735.0,
+      "capacity": 1314
+    }
+  ],
+  "scenarios": {
+    "3": {
+      "max_branches": 3,
+      "opened_branches": [
+        "B01",
+        "B06",
+        "B07"
+      ],
+      "total_cost": 189140.95,
+      "fixed_cost": 18425.0,
+      "transport_cost": 170715.95,
+      "avg_distance": 18.08,
+      "assignments": [
+        {
+          "customer_id": "C001",
+          "branch_id": "B01",
+          "distance": 9.0,
+          "demand": 27
+        },
+        {
+          "customer_id": "C002",
+          "branch_id": "B07",
+          "distance": 12.33,
+          "demand": 29
+        },
+        {
+          "customer_id": "C003",
+          "branch_id": "B07",
+          "distance": 7.76,
+          "demand": 17
+        },
+        {
+          "customer_id": "C004",
+          "branch_id": "B06",
+          "distance": 2.09,
+          "demand": 27
+        },
+        {
+          "customer_id": "C005",
+          "branch_id": "B06",
+          "distance": 14.79,
+          "demand": 33
+        },
+        {
+          "customer_id": "C006",
+          "branch_id": "B07",
+          "distance": 29.55,
+          "demand": 20
+        },
+        {
+          "customer_id": "C007",
+          "branch_id": "B01",
+          "distance": 13.83,
+          "demand": 24
+        },
+        {
+          "customer_id": "C008",
+          "branch_id": "B07",
+          "distance": 8.53,
+          "demand": 25
+        },
+        {
+          "customer_id": "C009",
+          "branch_id": "B01",
+          "distance": 55.64,
+          "demand": 30
+        },
+        {
+          "customer_id": "C010",
+          "branch_id": "B01",
+          "distance": 1.67,
+          "demand": 25
+        },
+        {
+          "customer_id": "C011",
+          "branch_id": "B06",
+          "distance": 9.04,
+          "demand": 38
+        },
+        {
+          "customer_id": "C012",
+          "branch_id": "B07",
+          "distance": 28.63,
+          "demand": 23
+        },
+        {
+          "customer_id": "C013",
+          "branch_id": "B07",
+          "distance": 1.65,
+          "demand": 27
+        },
+        {
+          "customer_id": "C014",
+          "branch_id": "B07",
+          "distance": 10.21,
+          "demand": 25
+        },
+        {
+          "customer_id": "C015",
+          "branch_id": "B07",
+          "distance": 2.9,
+          "demand": 18
+        },
+        {
+          "customer_id": "C016",
+          "branch_id": "B07",
+          "distance": 8.41,
+          "demand": 36
+        },
+        {
+          "customer_id": "C017",
+          "branch_id": "B06",
+          "distance": 7.23,
+          "demand": 20
+        },
+        {
+          "customer_id": "C018",
+          "branch_id": "B01",
+          "distance": 2.32,
+          "demand": 22
+        },
+        {
+          "customer_id": "C019",
+          "branch_id": "B06",
+          "distance": 7.71,
+          "demand": 40
+        },
+        {
+          "customer_id": "C020",
+          "branch_id": "B06",
+          "distance": 24.08,
+          "demand": 46
+        },
+        {
+          "customer_id": "C021",
+          "branch_id": "B06",
+          "distance": 14.45,
+          "demand": 36
+        },
+        {
+          "customer_id": "C022",
+          "branch_id": "B01",
+          "distance": 52.2,
+          "demand": 44
+        },
+        {
+          "customer_id": "C023",
+          "branch_id": "B01",
+          "distance": 5.37,
+          "demand": 42
+        },
+        {
+          "customer_id": "C024",
+          "branch_id": "B06",
+          "distance": 19.23,
+          "demand": 29
+        },
+        {
+          "customer_id": "C025",
+          "branch_id": "B07",
+          "distance": 6.14,
+          "demand": 39
+        },
+        {
+          "customer_id": "C026",
+          "branch_id": "B07",
+          "distance": 15.63,
+          "demand": 23
+        },
+        {
+          "customer_id": "C027",
+          "branch_id": "B06",
+          "distance": 5.87,
+          "demand": 28
+        },
+        {
+          "customer_id": "C028",
+          "branch_id": "B06",
+          "distance": 11.81,
+          "demand": 31
+        },
+        {
+          "customer_id": "C029",
+          "branch_id": "B06",
+          "distance": 12.84,
+          "demand": 46
+        },
+        {
+          "customer_id": "C030",
+          "branch_id": "B06",
+          "distance": 8.37,
+          "demand": 42
+        },
+        {
+          "customer_id": "C031",
+          "branch_id": "B06",
+          "distance": 9.8,
+          "demand": 29
+        },
+        {
+          "customer_id": "C032",
+          "branch_id": "B01",
+          "distance": 45.37,
+          "demand": 35
+        },
+        {
+          "customer_id": "C033",
+          "branch_id": "B01",
+          "distance": 11.24,
+          "demand": 19
+        },
+        {
+          "customer_id": "C034",
+          "branch_id": "B06",
+          "distance": 3.1,
+          "demand": 40
+        },
+        {
+          "customer_id": "C035",
+          "branch_id": "B07",
+          "distance": 19.66,
+          "demand": 31
+        },
+        {
+          "customer_id": "C036",
+          "branch_id": "B01",
+          "distance": 9.52,
+          "demand": 31
+        },
+        {
+          "customer_id": "C037",
+          "branch_id": "B06",
+          "distance": 13.53,
+          "demand": 39
+        },
+        {
+          "customer_id": "C038",
+          "branch_id": "B07",
+          "distance": 30.45,
+          "demand": 34
+        },
+        {
+          "customer_id": "C039",
+          "branch_id": "B01",
+          "distance": 42.2,
+          "demand": 14
+        },
+        {
+          "customer_id": "C040",
+          "branch_id": "B07",
+          "distance": 10.24,
+          "demand": 22
+        },
+        {
+          "customer_id": "C041",
+          "branch_id": "B01",
+          "distance": 28.3,
+          "demand": 18
+        },
+        {
+          "customer_id": "C042",
+          "branch_id": "B07",
+          "distance": 8.46,
+          "demand": 38
+        },
+        {
+          "customer_id": "C043",
+          "branch_id": "B07",
+          "distance": 16.68,
+          "demand": 13
+        },
+        {
+          "customer_id": "C044",
+          "branch_id": "B01",
+          "distance": 47.16,
+          "demand": 19
+        },
+        {
+          "customer_id": "C045",
+          "branch_id": "B01",
+          "distance": 3.88,
+          "demand": 33
+        },
+        {
+          "customer_id": "C046",
+          "branch_id": "B07",
+          "distance": 31.15,
+          "demand": 37
+        },
+        {
+          "customer_id": "C047",
+          "branch_id": "B06",
+          "distance": 17.51,
+          "demand": 30
+        },
+        {
+          "customer_id": "C048",
+          "branch_id": "B06",
+          "distance": 15.87,
+          "demand": 42
+        },
+        {
+          "customer_id": "C049",
+          "branch_id": "B07",
+          "distance": 17.1,
+          "demand": 45
+        },
+        {
+          "customer_id": "C050",
+          "branch_id": "B07",
+          "distance": 10.81,
+          "demand": 16
+        },
+        {
+          "customer_id": "C051",
+          "branch_id": "B07",
+          "distance": 8.38,
+          "demand": 46
+        },
+        {
+          "customer_id": "C052",
+          "branch_id": "B01",
+          "distance": 9.47,
+          "demand": 34
+        },
+        {
+          "customer_id": "C053",
+          "branch_id": "B07",
+          "distance": 46.67,
+          "demand": 34
+        },
+        {
+          "customer_id": "C054",
+          "branch_id": "B06",
+          "distance": 13.7,
+          "demand": 15
+        },
+        {
+          "customer_id": "C055",
+          "branch_id": "B06",
+          "distance": 2.73,
+          "demand": 34
+        },
+        {
+          "customer_id": "C056",
+          "branch_id": "B01",
+          "distance": 1.51,
+          "demand": 38
+        },
+        {
+          "customer_id": "C057",
+          "branch_id": "B06",
+          "distance": 13.75,
+          "demand": 32
+        },
+        {
+          "customer_id": "C058",
+          "branch_id": "B01",
+          "distance": 11.57,
+          "demand": 15
+        },
+        {
+          "customer_id": "C059",
+          "branch_id": "B07",
+          "distance": 9.52,
+          "demand": 30
+        },
+        {
+          "customer_id": "C060",
+          "branch_id": "B07",
+          "distance": 15.78,
+          "demand": 45
+        },
+        {
+          "customer_id": "C061",
+          "branch_id": "B01",
+          "distance": 35.55,
+          "demand": 38
+        },
+        {
+          "customer_id": "C062",
+          "branch_id": "B07",
+          "distance": 13.66,
+          "demand": 16
+        },
+        {
+          "customer_id": "C063",
+          "branch_id": "B01",
+          "distance": 51.57,
+          "demand": 46
+        },
+        {
+          "customer_id": "C064",
+          "branch_id": "B01",
+          "distance": 35.08,
+          "demand": 46
+        },
+        {
+          "customer_id": "C065",
+          "branch_id": "B06",
+          "distance": 17.63,
+          "demand": 18
+        },
+        {
+          "customer_id": "C066",
+          "branch_id": "B01",
+          "distance": 44.96,
+          "demand": 40
+        },
+        {
+          "customer_id": "C067",
+          "branch_id": "B07",
+          "distance": 26.2,
+          "demand": 26
+        },
+        {
+          "customer_id": "C068",
+          "branch_id": "B01",
+          "distance": 52.48,
+          "demand": 33
+        },
+        {
+          "customer_id": "C069",
+          "branch_id": "B01",
+          "distance": 11.36,
+          "demand": 28
+        },
+        {
+          "customer_id": "C070",
+          "branch_id": "B06",
+          "distance": 9.69,
+          "demand": 40
+        },
+        {
+          "customer_id": "C071",
+          "branch_id": "B07",
+          "distance": 2.05,
+          "demand": 47
+        },
+        {
+          "customer_id": "C072",
+          "branch_id": "B01",
+          "distance": 11.99,
+          "demand": 40
+        },
+        {
+          "customer_id": "C073",
+          "branch_id": "B06",
+          "distance": 7.25,
+          "demand": 45
+        },
+        {
+          "customer_id": "C074",
+          "branch_id": "B01",
+          "distance": 15.49,
+          "demand": 46
+        },
+        {
+          "customer_id": "C075",
+          "branch_id": "B07",
+          "distance": 9.83,
+          "demand": 15
+        },
+        {
+          "customer_id": "C076",
+          "branch_id": "B06",
+          "distance": 17.81,
+          "demand": 21
+        },
+        {
+          "customer_id": "C077",
+          "branch_id": "B07",
+          "distance": 39.51,
+          "demand": 37
+        },
+        {
+          "customer_id": "C078",
+          "branch_id": "B07",
+          "distance": 45.88,
+          "demand": 33
+        },
+        {
+          "customer_id": "C079",
+          "branch_id": "B06",
+          "distance": 11.08,
+          "demand": 13
+        },
+        {
+          "customer_id": "C080",
+          "branch_id": "B07",
+          "distance": 14.9,
+          "demand": 15
+        },
+        {
+          "customer_id": "C081",
+          "branch_id": "B06",
+          "distance": 18.95,
+          "demand": 30
+        },
+        {
+          "customer_id": "C082",
+          "branch_id": "B06",
+          "distance": 10.66,
+          "demand": 34
+        },
+        {
+          "customer_id": "C083",
+          "branch_id": "B01",
+          "distance": 10.8,
+          "demand": 18
+        },
+        {
+          "customer_id": "C084",
+          "branch_id": "B01",
+          "distance": 37.29,
+          "demand": 18
+        },
+        {
+          "customer_id": "C085",
+          "branch_id": "B07",
+          "distance": 28.39,
+          "demand": 16
+        },
+        {
+          "customer_id": "C086",
+          "branch_id": "B07",
+          "distance": 5.27,
+          "demand": 32
+        },
+        {
+          "customer_id": "C087",
+          "branch_id": "B01",
+          "distance": 12.05,
+          "demand": 12
+        },
+        {
+          "customer_id": "C088",
+          "branch_id": "B01",
+          "distance": 57.79,
+          "demand": 32
+        },
+        {
+          "customer_id": "C089",
+          "branch_id": "B07",
+          "distance": 5.51,
+          "demand": 29
+        },
+        {
+          "customer_id": "C090",
+          "branch_id": "B01",
+          "distance": 27.06,
+          "demand": 28
+        },
+        {
+          "customer_id": "C091",
+          "branch_id": "B06",
+          "distance": 20.01,
+          "demand": 36
+        },
+        {
+          "customer_id": "C092",
+          "branch_id": "B06",
+          "distance": 20.29,
+          "demand": 30
+        },
+        {
+          "customer_id": "C093",
+          "branch_id": "B06",
+          "distance": 7.59,
+          "demand": 38
+        },
+        {
+          "customer_id": "C094",
+          "branch_id": "B07",
+          "distance": 43.05,
+          "demand": 39
+        },
+        {
+          "customer_id": "C095",
+          "branch_id": "B01",
+          "distance": 21.96,
+          "demand": 45
+        },
+        {
+          "customer_id": "C096",
+          "branch_id": "B07",
+          "distance": 45.69,
+          "demand": 40
+        },
+        {
+          "customer_id": "C097",
+          "branch_id": "B01",
+          "distance": 51.02,
+          "demand": 30
+        },
+        {
+          "customer_id": "C098",
+          "branch_id": "B07",
+          "distance": 17.87,
+          "demand": 29
+        },
+        {
+          "customer_id": "C099",
+          "branch_id": "B07",
+          "distance": 8.61,
+          "demand": 20
+        },
+        {
+          "customer_id": "C100",
+          "branch_id": "B01",
+          "distance": 7.08,
+          "demand": 33
+        },
+        {
+          "customer_id": "C101",
+          "branch_id": "B06",
+          "distance": 15.31,
+          "demand": 17
+        },
+        {
+          "customer_id": "C102",
+          "branch_id": "B01",
+          "distance": 3.26,
+          "demand": 45
+        },
+        {
+          "customer_id": "C103",
+          "branch_id": "B07",
+          "distance": 30.63,
+          "demand": 42
+        },
+        {
+          "customer_id": "C104",
+          "branch_id": "B01",
+          "distance": 9.7,
+          "demand": 16
+        },
+        {
+          "customer_id": "C105",
+          "branch_id": "B07",
+          "distance": 5.99,
+          "demand": 40
+        },
+        {
+          "customer_id": "C106",
+          "branch_id": "B07",
+          "distance": 3.16,
+          "demand": 16
+        },
+        {
+          "customer_id": "C107",
+          "branch_id": "B07",
+          "distance": 6.25,
+          "demand": 37
+        },
+        {
+          "customer_id": "C108",
+          "branch_id": "B07",
+          "distance": 19.82,
+          "demand": 15
+        },
+        {
+          "customer_id": "C109",
+          "branch_id": "B06",
+          "distance": 6.02,
+          "demand": 29
+        },
+        {
+          "customer_id": "C110",
+          "branch_id": "B07",
+          "distance": 8.71,
+          "demand": 35
+        },
+        {
+          "customer_id": "C111",
+          "branch_id": "B07",
+          "distance": 53.2,
+          "demand": 38
+        },
+        {
+          "customer_id": "C112",
+          "branch_id": "B07",
+          "distance": 14.2,
+          "demand": 27
+        },
+        {
+          "customer_id": "C113",
+          "branch_id": "B06",
+          "distance": 2.14,
+          "demand": 45
+        },
+        {
+          "customer_id": "C114",
+          "branch_id": "B06",
+          "distance": 20.11,
+          "demand": 39
+        },
+        {
+          "customer_id": "C115",
+          "branch_id": "B06",
+          "distance": 8.0,
+          "demand": 19
+        },
+        {
+          "customer_id": "C116",
+          "branch_id": "B06",
+          "distance": 12.54,
+          "demand": 36
+        },
+        {
+          "customer_id": "C117",
+          "branch_id": "B01",
+          "distance": 0.33,
+          "demand": 38
+        },
+        {
+          "customer_id": "C118",
+          "branch_id": "B01",
+          "distance": 27.04,
+          "demand": 24
+        },
+        {
+          "customer_id": "C119",
+          "branch_id": "B01",
+          "distance": 52.05,
+          "demand": 38
+        },
+        {
+          "customer_id": "C120",
+          "branch_id": "B01",
+          "distance": 6.14,
+          "demand": 44
+        }
+      ],
+      "branch_utilization": [
+        {
+          "branch_id": "B01",
+          "name": "Northgate",
+          "opened": true,
+          "fixed_cost": 6978.0,
+          "capacity": 1430,
+          "assigned_demand": 1208,
+          "utilization_pct": 84.5
+        },
+        {
+          "branch_id": "B02",
+          "name": "Westside Hub",
+          "opened": false,
+          "fixed_cost": 6792.0,
+          "capacity": 1023,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        },
+        {
+          "branch_id": "B03",
+          "name": "Northeast Plaza",
+          "opened": false,
+          "fixed_cost": 6357.0,
+          "capacity": 993,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        },
+        {
+          "branch_id": "B04",
+          "name": "Highland Park",
+          "opened": false,
+          "fixed_cost": 5119.0,
+          "capacity": 1418,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        },
+        {
+          "branch_id": "B05",
+          "name": "Southpoint",
+          "opened": false,
+          "fixed_cost": 6903.0,
+          "capacity": 1227,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        },
+        {
+          "branch_id": "B06",
+          "name": "Riverbend",
+          "opened": true,
+          "fixed_cost": 5438.0,
+          "capacity": 1168,
+          "assigned_demand": 1167,
+          "utilization_pct": 99.9
+        },
+        {
+          "branch_id": "B07",
+          "name": "Eastgate",
+          "opened": true,
+          "fixed_cost": 6009.0,
+          "capacity": 1318,
+          "assigned_demand": 1317,
+          "utilization_pct": 99.9
+        },
+        {
+          "branch_id": "B08",
+          "name": "Harbor View",
+          "opened": false,
+          "fixed_cost": 5269.0,
+          "capacity": 1141,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        },
+        {
+          "branch_id": "B09",
+          "name": "Midtown Central",
+          "opened": false,
+          "fixed_cost": 5264.0,
+          "capacity": 1013,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        },
+        {
+          "branch_id": "B10",
+          "name": "Crossroads",
+          "opened": false,
+          "fixed_cost": 4735.0,
+          "capacity": 1314,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        }
+      ]
+    },
+    "4": {
+      "max_branches": 4,
+      "opened_branches": [
+        "B01",
+        "B03",
+        "B06",
+        "B07"
+      ],
+      "total_cost": 139413.7,
+      "fixed_cost": 24782.0,
+      "transport_cost": 114631.7,
+      "avg_distance": 12.63,
+      "assignments": [
+        {
+          "customer_id": "C001",
+          "branch_id": "B01",
+          "distance": 9.0,
+          "demand": 27
+        },
+        {
+          "customer_id": "C002",
+          "branch_id": "B07",
+          "distance": 12.33,
+          "demand": 29
+        },
+        {
+          "customer_id": "C003",
+          "branch_id": "B07",
+          "distance": 7.76,
+          "demand": 17
+        },
+        {
+          "customer_id": "C004",
+          "branch_id": "B06",
+          "distance": 2.09,
+          "demand": 27
+        },
+        {
+          "customer_id": "C005",
+          "branch_id": "B06",
+          "distance": 14.79,
+          "demand": 33
+        },
+        {
+          "customer_id": "C006",
+          "branch_id": "B07",
+          "distance": 29.55,
+          "demand": 20
+        },
+        {
+          "customer_id": "C007",
+          "branch_id": "B01",
+          "distance": 13.83,
+          "demand": 24
+        },
+        {
+          "customer_id": "C008",
+          "branch_id": "B07",
+          "distance": 8.53,
+          "demand": 25
+        },
+        {
+          "customer_id": "C009",
+          "branch_id": "B03",
+          "distance": 5.03,
+          "demand": 30
+        },
+        {
+          "customer_id": "C010",
+          "branch_id": "B01",
+          "distance": 1.67,
+          "demand": 25
+        },
+        {
+          "customer_id": "C011",
+          "branch_id": "B06",
+          "distance": 9.04,
+          "demand": 38
+        },
+        {
+          "customer_id": "C012",
+          "branch_id": "B07",
+          "distance": 28.63,
+          "demand": 23
+        },
+        {
+          "customer_id": "C013",
+          "branch_id": "B07",
+          "distance": 1.65,
+          "demand": 27
+        },
+        {
+          "customer_id": "C014",
+          "branch_id": "B07",
+          "distance": 10.21,
+          "demand": 25
+        },
+        {
+          "customer_id": "C015",
+          "branch_id": "B07",
+          "distance": 2.9,
+          "demand": 18
+        },
+        {
+          "customer_id": "C016",
+          "branch_id": "B07",
+          "distance": 8.41,
+          "demand": 36
+        },
+        {
+          "customer_id": "C017",
+          "branch_id": "B06",
+          "distance": 7.23,
+          "demand": 20
+        },
+        {
+          "customer_id": "C018",
+          "branch_id": "B01",
+          "distance": 2.32,
+          "demand": 22
+        },
+        {
+          "customer_id": "C019",
+          "branch_id": "B06",
+          "distance": 7.71,
+          "demand": 40
+        },
+        {
+          "customer_id": "C020",
+          "branch_id": "B06",
+          "distance": 24.08,
+          "demand": 46
+        },
+        {
+          "customer_id": "C021",
+          "branch_id": "B06",
+          "distance": 14.45,
+          "demand": 36
+        },
+        {
+          "customer_id": "C022",
+          "branch_id": "B03",
+          "distance": 9.12,
+          "demand": 44
+        },
+        {
+          "customer_id": "C023",
+          "branch_id": "B01",
+          "distance": 5.37,
+          "demand": 42
+        },
+        {
+          "customer_id": "C024",
+          "branch_id": "B06",
+          "distance": 19.23,
+          "demand": 29
+        },
+        {
+          "customer_id": "C025",
+          "branch_id": "B07",
+          "distance": 6.14,
+          "demand": 39
+        },
+        {
+          "customer_id": "C026",
+          "branch_id": "B07",
+          "distance": 15.63,
+          "demand": 23
+        },
+        {
+          "customer_id": "C027",
+          "branch_id": "B06",
+          "distance": 5.87,
+          "demand": 28
+        },
+        {
+          "customer_id": "C028",
+          "branch_id": "B06",
+          "distance": 11.81,
+          "demand": 31
+        },
+        {
+          "customer_id": "C029",
+          "branch_id": "B06",
+          "distance": 12.84,
+          "demand": 46
+        },
+        {
+          "customer_id": "C030",
+          "branch_id": "B06",
+          "distance": 8.37,
+          "demand": 42
+        },
+        {
+          "customer_id": "C031",
+          "branch_id": "B06",
+          "distance": 9.8,
+          "demand": 29
+        },
+        {
+          "customer_id": "C032",
+          "branch_id": "B03",
+          "distance": 6.72,
+          "demand": 35
+        },
+        {
+          "customer_id": "C033",
+          "branch_id": "B01",
+          "distance": 11.24,
+          "demand": 19
+        },
+        {
+          "customer_id": "C034",
+          "branch_id": "B06",
+          "distance": 3.1,
+          "demand": 40
+        },
+        {
+          "customer_id": "C035",
+          "branch_id": "B07",
+          "distance": 19.66,
+          "demand": 31
+        },
+        {
+          "customer_id": "C036",
+          "branch_id": "B01",
+          "distance": 9.52,
+          "demand": 31
+        },
+        {
+          "customer_id": "C037",
+          "branch_id": "B06",
+          "distance": 13.53,
+          "demand": 39
+        },
+        {
+          "customer_id": "C038",
+          "branch_id": "B07",
+          "distance": 30.45,
+          "demand": 34
+        },
+        {
+          "customer_id": "C039",
+          "branch_id": "B03",
+          "distance": 14.94,
+          "demand": 14
+        },
+        {
+          "customer_id": "C040",
+          "branch_id": "B07",
+          "distance": 10.24,
+          "demand": 22
+        },
+        {
+          "customer_id": "C041",
+          "branch_id": "B01",
+          "distance": 28.3,
+          "demand": 18
+        },
+        {
+          "customer_id": "C042",
+          "branch_id": "B07",
+          "distance": 8.46,
+          "demand": 38
+        },
+        {
+          "customer_id": "C043",
+          "branch_id": "B07",
+          "distance": 16.68,
+          "demand": 13
+        },
+        {
+          "customer_id": "C044",
+          "branch_id": "B03",
+          "distance": 7.4,
+          "demand": 19
+        },
+        {
+          "customer_id": "C045",
+          "branch_id": "B01",
+          "distance": 3.88,
+          "demand": 33
+        },
+        {
+          "customer_id": "C046",
+          "branch_id": "B03",
+          "distance": 27.86,
+          "demand": 37
+        },
+        {
+          "customer_id": "C047",
+          "branch_id": "B06",
+          "distance": 17.51,
+          "demand": 30
+        },
+        {
+          "customer_id": "C048",
+          "branch_id": "B06",
+          "distance": 15.87,
+          "demand": 42
+        },
+        {
+          "customer_id": "C049",
+          "branch_id": "B07",
+          "distance": 17.1,
+          "demand": 45
+        },
+        {
+          "customer_id": "C050",
+          "branch_id": "B07",
+          "distance": 10.81,
+          "demand": 16
+        },
+        {
+          "customer_id": "C051",
+          "branch_id": "B07",
+          "distance": 8.38,
+          "demand": 46
+        },
+        {
+          "customer_id": "C052",
+          "branch_id": "B01",
+          "distance": 9.47,
+          "demand": 34
+        },
+        {
+          "customer_id": "C053",
+          "branch_id": "B03",
+          "distance": 22.01,
+          "demand": 34
+        },
+        {
+          "customer_id": "C054",
+          "branch_id": "B06",
+          "distance": 13.7,
+          "demand": 15
+        },
+        {
+          "customer_id": "C055",
+          "branch_id": "B06",
+          "distance": 2.73,
+          "demand": 34
+        },
+        {
+          "customer_id": "C056",
+          "branch_id": "B01",
+          "distance": 1.51,
+          "demand": 38
+        },
+        {
+          "customer_id": "C057",
+          "branch_id": "B06",
+          "distance": 13.75,
+          "demand": 32
+        },
+        {
+          "customer_id": "C058",
+          "branch_id": "B01",
+          "distance": 11.57,
+          "demand": 15
+        },
+        {
+          "customer_id": "C059",
+          "branch_id": "B07",
+          "distance": 9.52,
+          "demand": 30
+        },
+        {
+          "customer_id": "C060",
+          "branch_id": "B07",
+          "distance": 15.78,
+          "demand": 45
+        },
+        {
+          "customer_id": "C061",
+          "branch_id": "B03",
+          "distance": 32.94,
+          "demand": 38
+        },
+        {
+          "customer_id": "C062",
+          "branch_id": "B07",
+          "distance": 13.66,
+          "demand": 16
+        },
+        {
+          "customer_id": "C063",
+          "branch_id": "B03",
+          "distance": 7.55,
+          "demand": 46
+        },
+        {
+          "customer_id": "C064",
+          "branch_id": "B03",
+          "distance": 22.47,
+          "demand": 46
+        },
+        {
+          "customer_id": "C065",
+          "branch_id": "B06",
+          "distance": 17.63,
+          "demand": 18
+        },
+        {
+          "customer_id": "C066",
+          "branch_id": "B03",
+          "distance": 15.41,
+          "demand": 40
+        },
+        {
+          "customer_id": "C067",
+          "branch_id": "B07",
+          "distance": 26.2,
+          "demand": 26
+        },
+        {
+          "customer_id": "C068",
+          "branch_id": "B03",
+          "distance": 10.5,
+          "demand": 33
+        },
+        {
+          "customer_id": "C069",
+          "branch_id": "B01",
+          "distance": 11.36,
+          "demand": 28
+        },
+        {
+          "customer_id": "C070",
+          "branch_id": "B06",
+          "distance": 9.69,
+          "demand": 40
+        },
+        {
+          "customer_id": "C071",
+          "branch_id": "B07",
+          "distance": 2.05,
+          "demand": 47
+        },
+        {
+          "customer_id": "C072",
+          "branch_id": "B01",
+          "distance": 11.99,
+          "demand": 40
+        },
+        {
+          "customer_id": "C073",
+          "branch_id": "B06",
+          "distance": 7.25,
+          "demand": 45
+        },
+        {
+          "customer_id": "C074",
+          "branch_id": "B01",
+          "distance": 15.49,
+          "demand": 46
+        },
+        {
+          "customer_id": "C075",
+          "branch_id": "B07",
+          "distance": 9.83,
+          "demand": 15
+        },
+        {
+          "customer_id": "C076",
+          "branch_id": "B06",
+          "distance": 17.81,
+          "demand": 21
+        },
+        {
+          "customer_id": "C077",
+          "branch_id": "B03",
+          "distance": 16.49,
+          "demand": 37
+        },
+        {
+          "customer_id": "C078",
+          "branch_id": "B03",
+          "distance": 6.52,
+          "demand": 33
+        },
+        {
+          "customer_id": "C079",
+          "branch_id": "B06",
+          "distance": 11.08,
+          "demand": 13
+        },
+        {
+          "customer_id": "C080",
+          "branch_id": "B07",
+          "distance": 14.9,
+          "demand": 15
+        },
+        {
+          "customer_id": "C081",
+          "branch_id": "B06",
+          "distance": 18.95,
+          "demand": 30
+        },
+        {
+          "customer_id": "C082",
+          "branch_id": "B06",
+          "distance": 10.66,
+          "demand": 34
+        },
+        {
+          "customer_id": "C083",
+          "branch_id": "B01",
+          "distance": 10.8,
+          "demand": 18
+        },
+        {
+          "customer_id": "C084",
+          "branch_id": "B03",
+          "distance": 32.09,
+          "demand": 18
+        },
+        {
+          "customer_id": "C085",
+          "branch_id": "B07",
+          "distance": 28.39,
+          "demand": 16
+        },
+        {
+          "customer_id": "C086",
+          "branch_id": "B07",
+          "distance": 5.27,
+          "demand": 32
+        },
+        {
+          "customer_id": "C087",
+          "branch_id": "B01",
+          "distance": 12.05,
+          "demand": 12
+        },
+        {
+          "customer_id": "C088",
+          "branch_id": "B03",
+          "distance": 9.48,
+          "demand": 32
+        },
+        {
+          "customer_id": "C089",
+          "branch_id": "B07",
+          "distance": 5.51,
+          "demand": 29
+        },
+        {
+          "customer_id": "C090",
+          "branch_id": "B01",
+          "distance": 27.06,
+          "demand": 28
+        },
+        {
+          "customer_id": "C091",
+          "branch_id": "B06",
+          "distance": 20.01,
+          "demand": 36
+        },
+        {
+          "customer_id": "C092",
+          "branch_id": "B06",
+          "distance": 20.29,
+          "demand": 30
+        },
+        {
+          "customer_id": "C093",
+          "branch_id": "B06",
+          "distance": 7.59,
+          "demand": 38
+        },
+        {
+          "customer_id": "C094",
+          "branch_id": "B03",
+          "distance": 23.91,
+          "demand": 39
+        },
+        {
+          "customer_id": "C095",
+          "branch_id": "B01",
+          "distance": 21.96,
+          "demand": 45
+        },
+        {
+          "customer_id": "C096",
+          "branch_id": "B03",
+          "distance": 26.81,
+          "demand": 40
+        },
+        {
+          "customer_id": "C097",
+          "branch_id": "B03",
+          "distance": 1.44,
+          "demand": 30
+        },
+        {
+          "customer_id": "C098",
+          "branch_id": "B07",
+          "distance": 17.87,
+          "demand": 29
+        },
+        {
+          "customer_id": "C099",
+          "branch_id": "B07",
+          "distance": 8.61,
+          "demand": 20
+        },
+        {
+          "customer_id": "C100",
+          "branch_id": "B01",
+          "distance": 7.08,
+          "demand": 33
+        },
+        {
+          "customer_id": "C101",
+          "branch_id": "B06",
+          "distance": 15.31,
+          "demand": 17
+        },
+        {
+          "customer_id": "C102",
+          "branch_id": "B01",
+          "distance": 3.26,
+          "demand": 45
+        },
+        {
+          "customer_id": "C103",
+          "branch_id": "B07",
+          "distance": 30.63,
+          "demand": 42
+        },
+        {
+          "customer_id": "C104",
+          "branch_id": "B01",
+          "distance": 9.7,
+          "demand": 16
+        },
+        {
+          "customer_id": "C105",
+          "branch_id": "B07",
+          "distance": 5.99,
+          "demand": 40
+        },
+        {
+          "customer_id": "C106",
+          "branch_id": "B07",
+          "distance": 3.16,
+          "demand": 16
+        },
+        {
+          "customer_id": "C107",
+          "branch_id": "B07",
+          "distance": 6.25,
+          "demand": 37
+        },
+        {
+          "customer_id": "C108",
+          "branch_id": "B07",
+          "distance": 19.82,
+          "demand": 15
+        },
+        {
+          "customer_id": "C109",
+          "branch_id": "B06",
+          "distance": 6.02,
+          "demand": 29
+        },
+        {
+          "customer_id": "C110",
+          "branch_id": "B07",
+          "distance": 8.71,
+          "demand": 35
+        },
+        {
+          "customer_id": "C111",
+          "branch_id": "B03",
+          "distance": 12.12,
+          "demand": 38
+        },
+        {
+          "customer_id": "C112",
+          "branch_id": "B07",
+          "distance": 14.2,
+          "demand": 27
+        },
+        {
+          "customer_id": "C113",
+          "branch_id": "B06",
+          "distance": 2.14,
+          "demand": 45
+        },
+        {
+          "customer_id": "C114",
+          "branch_id": "B06",
+          "distance": 20.11,
+          "demand": 39
+        },
+        {
+          "customer_id": "C115",
+          "branch_id": "B06",
+          "distance": 8.0,
+          "demand": 19
+        },
+        {
+          "customer_id": "C116",
+          "branch_id": "B06",
+          "distance": 12.54,
+          "demand": 36
+        },
+        {
+          "customer_id": "C117",
+          "branch_id": "B01",
+          "distance": 0.33,
+          "demand": 38
+        },
+        {
+          "customer_id": "C118",
+          "branch_id": "B01",
+          "distance": 27.04,
+          "demand": 24
+        },
+        {
+          "customer_id": "C119",
+          "branch_id": "B03",
+          "distance": 0.5,
+          "demand": 38
+        },
+        {
+          "customer_id": "C120",
+          "branch_id": "B01",
+          "distance": 6.14,
+          "demand": 44
+        }
+      ],
+      "branch_utilization": [
+        {
+          "branch_id": "B01",
+          "name": "Northgate",
+          "opened": true,
+          "fixed_cost": 6978.0,
+          "capacity": 1430,
+          "assigned_demand": 745,
+          "utilization_pct": 52.1
+        },
+        {
+          "branch_id": "B02",
+          "name": "Westside Hub",
+          "opened": false,
+          "fixed_cost": 6792.0,
+          "capacity": 1023,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        },
+        {
+          "branch_id": "B03",
+          "name": "Northeast Plaza",
+          "opened": true,
+          "fixed_cost": 6357.0,
+          "capacity": 993,
+          "assigned_demand": 721,
+          "utilization_pct": 72.6
+        },
+        {
+          "branch_id": "B04",
+          "name": "Highland Park",
+          "opened": false,
+          "fixed_cost": 5119.0,
+          "capacity": 1418,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        },
+        {
+          "branch_id": "B05",
+          "name": "Southpoint",
+          "opened": false,
+          "fixed_cost": 6903.0,
+          "capacity": 1227,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        },
+        {
+          "branch_id": "B06",
+          "name": "Riverbend",
+          "opened": true,
+          "fixed_cost": 5438.0,
+          "capacity": 1168,
+          "assigned_demand": 1167,
+          "utilization_pct": 99.9
+        },
+        {
+          "branch_id": "B07",
+          "name": "Eastgate",
+          "opened": true,
+          "fixed_cost": 6009.0,
+          "capacity": 1318,
+          "assigned_demand": 1059,
+          "utilization_pct": 80.3
+        },
+        {
+          "branch_id": "B08",
+          "name": "Harbor View",
+          "opened": false,
+          "fixed_cost": 5269.0,
+          "capacity": 1141,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        },
+        {
+          "branch_id": "B09",
+          "name": "Midtown Central",
+          "opened": false,
+          "fixed_cost": 5264.0,
+          "capacity": 1013,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        },
+        {
+          "branch_id": "B10",
+          "name": "Crossroads",
+          "opened": false,
+          "fixed_cost": 4735.0,
+          "capacity": 1314,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        }
+      ]
+    },
+    "5": {
+      "max_branches": 5,
+      "opened_branches": [
+        "B01",
+        "B03",
+        "B05",
+        "B07",
+        "B09"
+      ],
+      "total_cost": 123219.03,
+      "fixed_cost": 31511.0,
+      "transport_cost": 91708.03,
+      "avg_distance": 10.12,
+      "assignments": [
+        {
+          "customer_id": "C001",
+          "branch_id": "B01",
+          "distance": 9.0,
+          "demand": 27
+        },
+        {
+          "customer_id": "C002",
+          "branch_id": "B07",
+          "distance": 12.33,
+          "demand": 29
+        },
+        {
+          "customer_id": "C003",
+          "branch_id": "B07",
+          "distance": 7.76,
+          "demand": 17
+        },
+        {
+          "customer_id": "C004",
+          "branch_id": "B05",
+          "distance": 13.32,
+          "demand": 27
+        },
+        {
+          "customer_id": "C005",
+          "branch_id": "B05",
+          "distance": 2.19,
+          "demand": 33
+        },
+        {
+          "customer_id": "C006",
+          "branch_id": "B09",
+          "distance": 7.47,
+          "demand": 20
+        },
+        {
+          "customer_id": "C007",
+          "branch_id": "B01",
+          "distance": 13.83,
+          "demand": 24
+        },
+        {
+          "customer_id": "C008",
+          "branch_id": "B07",
+          "distance": 8.53,
+          "demand": 25
+        },
+        {
+          "customer_id": "C009",
+          "branch_id": "B03",
+          "distance": 5.03,
+          "demand": 30
+        },
+        {
+          "customer_id": "C010",
+          "branch_id": "B01",
+          "distance": 1.67,
+          "demand": 25
+        },
+        {
+          "customer_id": "C011",
+          "branch_id": "B05",
+          "distance": 9.34,
+          "demand": 38
+        },
+        {
+          "customer_id": "C012",
+          "branch_id": "B09",
+          "distance": 6.84,
+          "demand": 23
+        },
+        {
+          "customer_id": "C013",
+          "branch_id": "B07",
+          "distance": 1.65,
+          "demand": 27
+        },
+        {
+          "customer_id": "C014",
+          "branch_id": "B07",
+          "distance": 10.21,
+          "demand": 25
+        },
+        {
+          "customer_id": "C015",
+          "branch_id": "B07",
+          "distance": 2.9,
+          "demand": 18
+        },
+        {
+          "customer_id": "C016",
+          "branch_id": "B07",
+          "distance": 8.41,
+          "demand": 36
+        },
+        {
+          "customer_id": "C017",
+          "branch_id": "B05",
+          "distance": 9.73,
+          "demand": 20
+        },
+        {
+          "customer_id": "C018",
+          "branch_id": "B01",
+          "distance": 2.32,
+          "demand": 22
+        },
+        {
+          "customer_id": "C019",
+          "branch_id": "B09",
+          "distance": 18.89,
+          "demand": 40
+        },
+        {
+          "customer_id": "C020",
+          "branch_id": "B05",
+          "distance": 9.72,
+          "demand": 46
+        },
+        {
+          "customer_id": "C021",
+          "branch_id": "B05",
+          "distance": 9.34,
+          "demand": 36
+        },
+        {
+          "customer_id": "C022",
+          "branch_id": "B03",
+          "distance": 9.12,
+          "demand": 44
+        },
+        {
+          "customer_id": "C023",
+          "branch_id": "B01",
+          "distance": 5.37,
+          "demand": 42
+        },
+        {
+          "customer_id": "C024",
+          "branch_id": "B09",
+          "distance": 8.13,
+          "demand": 29
+        },
+        {
+          "customer_id": "C025",
+          "branch_id": "B07",
+          "distance": 6.14,
+          "demand": 39
+        },
+        {
+          "customer_id": "C026",
+          "branch_id": "B07",
+          "distance": 15.63,
+          "demand": 23
+        },
+        {
+          "customer_id": "C027",
+          "branch_id": "B05",
+          "distance": 8.68,
+          "demand": 28
+        },
+        {
+          "customer_id": "C028",
+          "branch_id": "B09",
+          "distance": 13.29,
+          "demand": 31
+        },
+        {
+          "customer_id": "C029",
+          "branch_id": "B05",
+          "distance": 5.24,
+          "demand": 46
+        },
+        {
+          "customer_id": "C030",
+          "branch_id": "B05",
+          "distance": 6.37,
+          "demand": 42
+        },
+        {
+          "customer_id": "C031",
+          "branch_id": "B05",
+          "distance": 17.62,
+          "demand": 29
+        },
+        {
+          "customer_id": "C032",
+          "branch_id": "B03",
+          "distance": 6.72,
+          "demand": 35
+        },
+        {
+          "customer_id": "C033",
+          "branch_id": "B01",
+          "distance": 11.24,
+          "demand": 19
+        },
+        {
+          "customer_id": "C034",
+          "branch_id": "B05",
+          "distance": 12.19,
+          "demand": 40
+        },
+        {
+          "customer_id": "C035",
+          "branch_id": "B09",
+          "distance": 16.02,
+          "demand": 31
+        },
+        {
+          "customer_id": "C036",
+          "branch_id": "B01",
+          "distance": 9.52,
+          "demand": 31
+        },
+        {
+          "customer_id": "C037",
+          "branch_id": "B09",
+          "distance": 12.16,
+          "demand": 39
+        },
+        {
+          "customer_id": "C038",
+          "branch_id": "B09",
+          "distance": 5.72,
+          "demand": 34
+        },
+        {
+          "customer_id": "C039",
+          "branch_id": "B03",
+          "distance": 14.94,
+          "demand": 14
+        },
+        {
+          "customer_id": "C040",
+          "branch_id": "B07",
+          "distance": 10.24,
+          "demand": 22
+        },
+        {
+          "customer_id": "C041",
+          "branch_id": "B01",
+          "distance": 28.3,
+          "demand": 18
+        },
+        {
+          "customer_id": "C042",
+          "branch_id": "B07",
+          "distance": 8.46,
+          "demand": 38
+        },
+        {
+          "customer_id": "C043",
+          "branch_id": "B07",
+          "distance": 16.68,
+          "demand": 13
+        },
+        {
+          "customer_id": "C044",
+          "branch_id": "B03",
+          "distance": 7.4,
+          "demand": 19
+        },
+        {
+          "customer_id": "C045",
+          "branch_id": "B01",
+          "distance": 3.88,
+          "demand": 33
+        },
+        {
+          "customer_id": "C046",
+          "branch_id": "B09",
+          "distance": 9.16,
+          "demand": 37
+        },
+        {
+          "customer_id": "C047",
+          "branch_id": "B05",
+          "distance": 7.3,
+          "demand": 30
+        },
+        {
+          "customer_id": "C048",
+          "branch_id": "B09",
+          "distance": 14.82,
+          "demand": 42
+        },
+        {
+          "customer_id": "C049",
+          "branch_id": "B07",
+          "distance": 17.1,
+          "demand": 45
+        },
+        {
+          "customer_id": "C050",
+          "branch_id": "B07",
+          "distance": 10.81,
+          "demand": 16
+        },
+        {
+          "customer_id": "C051",
+          "branch_id": "B07",
+          "distance": 8.38,
+          "demand": 46
+        },
+        {
+          "customer_id": "C052",
+          "branch_id": "B01",
+          "distance": 9.47,
+          "demand": 34
+        },
+        {
+          "customer_id": "C053",
+          "branch_id": "B03",
+          "distance": 22.01,
+          "demand": 34
+        },
+        {
+          "customer_id": "C054",
+          "branch_id": "B05",
+          "distance": 12.49,
+          "demand": 15
+        },
+        {
+          "customer_id": "C055",
+          "branch_id": "B05",
+          "distance": 13.03,
+          "demand": 34
+        },
+        {
+          "customer_id": "C056",
+          "branch_id": "B01",
+          "distance": 1.51,
+          "demand": 38
+        },
+        {
+          "customer_id": "C057",
+          "branch_id": "B05",
+          "distance": 6.0,
+          "demand": 32
+        },
+        {
+          "customer_id": "C058",
+          "branch_id": "B01",
+          "distance": 11.57,
+          "demand": 15
+        },
+        {
+          "customer_id": "C059",
+          "branch_id": "B07",
+          "distance": 9.52,
+          "demand": 30
+        },
+        {
+          "customer_id": "C060",
+          "branch_id": "B07",
+          "distance": 15.78,
+          "demand": 45
+        },
+        {
+          "customer_id": "C061",
+          "branch_id": "B09",
+          "distance": 2.63,
+          "demand": 38
+        },
+        {
+          "customer_id": "C062",
+          "branch_id": "B07",
+          "distance": 13.66,
+          "demand": 16
+        },
+        {
+          "customer_id": "C063",
+          "branch_id": "B03",
+          "distance": 7.55,
+          "demand": 46
+        },
+        {
+          "customer_id": "C064",
+          "branch_id": "B09",
+          "distance": 13.55,
+          "demand": 46
+        },
+        {
+          "customer_id": "C065",
+          "branch_id": "B05",
+          "distance": 10.08,
+          "demand": 18
+        },
+        {
+          "customer_id": "C066",
+          "branch_id": "B03",
+          "distance": 15.41,
+          "demand": 40
+        },
+        {
+          "customer_id": "C067",
+          "branch_id": "B09",
+          "distance": 14.73,
+          "demand": 26
+        },
+        {
+          "customer_id": "C068",
+          "branch_id": "B03",
+          "distance": 10.5,
+          "demand": 33
+        },
+        {
+          "customer_id": "C069",
+          "branch_id": "B01",
+          "distance": 11.36,
+          "demand": 28
+        },
+        {
+          "customer_id": "C070",
+          "branch_id": "B05",
+          "distance": 9.57,
+          "demand": 40
+        },
+        {
+          "customer_id": "C071",
+          "branch_id": "B07",
+          "distance": 2.05,
+          "demand": 47
+        },
+        {
+          "customer_id": "C072",
+          "branch_id": "B01",
+          "distance": 11.99,
+          "demand": 40
+        },
+        {
+          "customer_id": "C073",
+          "branch_id": "B05",
+          "distance": 8.86,
+          "demand": 45
+        },
+        {
+          "customer_id": "C074",
+          "branch_id": "B01",
+          "distance": 15.49,
+          "demand": 46
+        },
+        {
+          "customer_id": "C075",
+          "branch_id": "B07",
+          "distance": 9.83,
+          "demand": 15
+        },
+        {
+          "customer_id": "C076",
+          "branch_id": "B05",
+          "distance": 3.56,
+          "demand": 21
+        },
+        {
+          "customer_id": "C077",
+          "branch_id": "B03",
+          "distance": 16.49,
+          "demand": 37
+        },
+        {
+          "customer_id": "C078",
+          "branch_id": "B03",
+          "distance": 6.52,
+          "demand": 33
+        },
+        {
+          "customer_id": "C079",
+          "branch_id": "B05",
+          "distance": 10.59,
+          "demand": 13
+        },
+        {
+          "customer_id": "C080",
+          "branch_id": "B07",
+          "distance": 14.9,
+          "demand": 15
+        },
+        {
+          "customer_id": "C081",
+          "branch_id": "B09",
+          "distance": 6.06,
+          "demand": 30
+        },
+        {
+          "customer_id": "C082",
+          "branch_id": "B05",
+          "distance": 4.57,
+          "demand": 34
+        },
+        {
+          "customer_id": "C083",
+          "branch_id": "B01",
+          "distance": 10.8,
+          "demand": 18
+        },
+        {
+          "customer_id": "C084",
+          "branch_id": "B09",
+          "distance": 2.09,
+          "demand": 18
+        },
+        {
+          "customer_id": "C085",
+          "branch_id": "B07",
+          "distance": 28.39,
+          "demand": 16
+        },
+        {
+          "customer_id": "C086",
+          "branch_id": "B07",
+          "distance": 5.27,
+          "demand": 32
+        },
+        {
+          "customer_id": "C087",
+          "branch_id": "B01",
+          "distance": 12.05,
+          "demand": 12
+        },
+        {
+          "customer_id": "C088",
+          "branch_id": "B03",
+          "distance": 9.48,
+          "demand": 32
+        },
+        {
+          "customer_id": "C089",
+          "branch_id": "B07",
+          "distance": 5.51,
+          "demand": 29
+        },
+        {
+          "customer_id": "C090",
+          "branch_id": "B09",
+          "distance": 18.3,
+          "demand": 28
+        },
+        {
+          "customer_id": "C091",
+          "branch_id": "B05",
+          "distance": 5.62,
+          "demand": 36
+        },
+        {
+          "customer_id": "C092",
+          "branch_id": "B09",
+          "distance": 7.49,
+          "demand": 30
+        },
+        {
+          "customer_id": "C093",
+          "branch_id": "B05",
+          "distance": 19.07,
+          "demand": 38
+        },
+        {
+          "customer_id": "C094",
+          "branch_id": "B03",
+          "distance": 23.91,
+          "demand": 39
+        },
+        {
+          "customer_id": "C095",
+          "branch_id": "B09",
+          "distance": 18.18,
+          "demand": 45
+        },
+        {
+          "customer_id": "C096",
+          "branch_id": "B03",
+          "distance": 26.81,
+          "demand": 40
+        },
+        {
+          "customer_id": "C097",
+          "branch_id": "B03",
+          "distance": 1.44,
+          "demand": 30
+        },
+        {
+          "customer_id": "C098",
+          "branch_id": "B07",
+          "distance": 17.87,
+          "demand": 29
+        },
+        {
+          "customer_id": "C099",
+          "branch_id": "B07",
+          "distance": 8.61,
+          "demand": 20
+        },
+        {
+          "customer_id": "C100",
+          "branch_id": "B01",
+          "distance": 7.08,
+          "demand": 33
+        },
+        {
+          "customer_id": "C101",
+          "branch_id": "B09",
+          "distance": 11.75,
+          "demand": 17
+        },
+        {
+          "customer_id": "C102",
+          "branch_id": "B01",
+          "distance": 3.26,
+          "demand": 45
+        },
+        {
+          "customer_id": "C103",
+          "branch_id": "B09",
+          "distance": 5.11,
+          "demand": 42
+        },
+        {
+          "customer_id": "C104",
+          "branch_id": "B01",
+          "distance": 9.7,
+          "demand": 16
+        },
+        {
+          "customer_id": "C105",
+          "branch_id": "B07",
+          "distance": 5.99,
+          "demand": 40
+        },
+        {
+          "customer_id": "C106",
+          "branch_id": "B07",
+          "distance": 3.16,
+          "demand": 16
+        },
+        {
+          "customer_id": "C107",
+          "branch_id": "B07",
+          "distance": 6.25,
+          "demand": 37
+        },
+        {
+          "customer_id": "C108",
+          "branch_id": "B07",
+          "distance": 19.82,
+          "demand": 15
+        },
+        {
+          "customer_id": "C109",
+          "branch_id": "B05",
+          "distance": 18.15,
+          "demand": 29
+        },
+        {
+          "customer_id": "C110",
+          "branch_id": "B07",
+          "distance": 8.71,
+          "demand": 35
+        },
+        {
+          "customer_id": "C111",
+          "branch_id": "B03",
+          "distance": 12.12,
+          "demand": 38
+        },
+        {
+          "customer_id": "C112",
+          "branch_id": "B07",
+          "distance": 14.2,
+          "demand": 27
+        },
+        {
+          "customer_id": "C113",
+          "branch_id": "B05",
+          "distance": 13.25,
+          "demand": 45
+        },
+        {
+          "customer_id": "C114",
+          "branch_id": "B05",
+          "distance": 5.8,
+          "demand": 39
+        },
+        {
+          "customer_id": "C115",
+          "branch_id": "B05",
+          "distance": 6.7,
+          "demand": 19
+        },
+        {
+          "customer_id": "C116",
+          "branch_id": "B05",
+          "distance": 1.89,
+          "demand": 36
+        },
+        {
+          "customer_id": "C117",
+          "branch_id": "B01",
+          "distance": 0.33,
+          "demand": 38
+        },
+        {
+          "customer_id": "C118",
+          "branch_id": "B09",
+          "distance": 15.49,
+          "demand": 24
+        },
+        {
+          "customer_id": "C119",
+          "branch_id": "B03",
+          "distance": 0.5,
+          "demand": 38
+        },
+        {
+          "customer_id": "C120",
+          "branch_id": "B01",
+          "distance": 6.14,
+          "demand": 44
+        }
+      ],
+      "branch_utilization": [
+        {
+          "branch_id": "B01",
+          "name": "Northgate",
+          "opened": true,
+          "fixed_cost": 6978.0,
+          "capacity": 1430,
+          "assigned_demand": 648,
+          "utilization_pct": 45.3
+        },
+        {
+          "branch_id": "B02",
+          "name": "Westside Hub",
+          "opened": false,
+          "fixed_cost": 6792.0,
+          "capacity": 1023,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        },
+        {
+          "branch_id": "B03",
+          "name": "Northeast Plaza",
+          "opened": true,
+          "fixed_cost": 6357.0,
+          "capacity": 993,
+          "assigned_demand": 582,
+          "utilization_pct": 58.6
+        },
+        {
+          "branch_id": "B04",
+          "name": "Highland Park",
+          "opened": false,
+          "fixed_cost": 5119.0,
+          "capacity": 1418,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        },
+        {
+          "branch_id": "B05",
+          "name": "Southpoint",
+          "opened": true,
+          "fixed_cost": 6903.0,
+          "capacity": 1227,
+          "assigned_demand": 909,
+          "utilization_pct": 74.1
+        },
+        {
+          "branch_id": "B06",
+          "name": "Riverbend",
+          "opened": false,
+          "fixed_cost": 5438.0,
+          "capacity": 1168,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        },
+        {
+          "branch_id": "B07",
+          "name": "Eastgate",
+          "opened": true,
+          "fixed_cost": 6009.0,
+          "capacity": 1318,
+          "assigned_demand": 883,
+          "utilization_pct": 67.0
+        },
+        {
+          "branch_id": "B08",
+          "name": "Harbor View",
+          "opened": false,
+          "fixed_cost": 5269.0,
+          "capacity": 1141,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        },
+        {
+          "branch_id": "B09",
+          "name": "Midtown Central",
+          "opened": true,
+          "fixed_cost": 5264.0,
+          "capacity": 1013,
+          "assigned_demand": 670,
+          "utilization_pct": 66.1
+        },
+        {
+          "branch_id": "B10",
+          "name": "Crossroads",
+          "opened": false,
+          "fixed_cost": 4735.0,
+          "capacity": 1314,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        }
+      ]
+    },
+    "6": {
+      "max_branches": 6,
+      "opened_branches": [
+        "B01",
+        "B03",
+        "B05",
+        "B06",
+        "B07",
+        "B09"
+      ],
+      "total_cost": 120563.71,
+      "fixed_cost": 36949.0,
+      "transport_cost": 83614.71,
+      "avg_distance": 9.35,
+      "assignments": [
+        {
+          "customer_id": "C001",
+          "branch_id": "B01",
+          "distance": 9.0,
+          "demand": 27
+        },
+        {
+          "customer_id": "C002",
+          "branch_id": "B07",
+          "distance": 12.33,
+          "demand": 29
+        },
+        {
+          "customer_id": "C003",
+          "branch_id": "B07",
+          "distance": 7.76,
+          "demand": 17
+        },
+        {
+          "customer_id": "C004",
+          "branch_id": "B06",
+          "distance": 2.09,
+          "demand": 27
+        },
+        {
+          "customer_id": "C005",
+          "branch_id": "B05",
+          "distance": 2.19,
+          "demand": 33
+        },
+        {
+          "customer_id": "C006",
+          "branch_id": "B09",
+          "distance": 7.47,
+          "demand": 20
+        },
+        {
+          "customer_id": "C007",
+          "branch_id": "B01",
+          "distance": 13.83,
+          "demand": 24
+        },
+        {
+          "customer_id": "C008",
+          "branch_id": "B07",
+          "distance": 8.53,
+          "demand": 25
+        },
+        {
+          "customer_id": "C009",
+          "branch_id": "B03",
+          "distance": 5.03,
+          "demand": 30
+        },
+        {
+          "customer_id": "C010",
+          "branch_id": "B01",
+          "distance": 1.67,
+          "demand": 25
+        },
+        {
+          "customer_id": "C011",
+          "branch_id": "B06",
+          "distance": 9.04,
+          "demand": 38
+        },
+        {
+          "customer_id": "C012",
+          "branch_id": "B09",
+          "distance": 6.84,
+          "demand": 23
+        },
+        {
+          "customer_id": "C013",
+          "branch_id": "B07",
+          "distance": 1.65,
+          "demand": 27
+        },
+        {
+          "customer_id": "C014",
+          "branch_id": "B07",
+          "distance": 10.21,
+          "demand": 25
+        },
+        {
+          "customer_id": "C015",
+          "branch_id": "B07",
+          "distance": 2.9,
+          "demand": 18
+        },
+        {
+          "customer_id": "C016",
+          "branch_id": "B07",
+          "distance": 8.41,
+          "demand": 36
+        },
+        {
+          "customer_id": "C017",
+          "branch_id": "B06",
+          "distance": 7.23,
+          "demand": 20
+        },
+        {
+          "customer_id": "C018",
+          "branch_id": "B01",
+          "distance": 2.32,
+          "demand": 22
+        },
+        {
+          "customer_id": "C019",
+          "branch_id": "B06",
+          "distance": 7.71,
+          "demand": 40
+        },
+        {
+          "customer_id": "C020",
+          "branch_id": "B05",
+          "distance": 9.72,
+          "demand": 46
+        },
+        {
+          "customer_id": "C021",
+          "branch_id": "B05",
+          "distance": 9.34,
+          "demand": 36
+        },
+        {
+          "customer_id": "C022",
+          "branch_id": "B03",
+          "distance": 9.12,
+          "demand": 44
+        },
+        {
+          "customer_id": "C023",
+          "branch_id": "B01",
+          "distance": 5.37,
+          "demand": 42
+        },
+        {
+          "customer_id": "C024",
+          "branch_id": "B09",
+          "distance": 8.13,
+          "demand": 29
+        },
+        {
+          "customer_id": "C025",
+          "branch_id": "B07",
+          "distance": 6.14,
+          "demand": 39
+        },
+        {
+          "customer_id": "C026",
+          "branch_id": "B07",
+          "distance": 15.63,
+          "demand": 23
+        },
+        {
+          "customer_id": "C027",
+          "branch_id": "B06",
+          "distance": 5.87,
+          "demand": 28
+        },
+        {
+          "customer_id": "C028",
+          "branch_id": "B06",
+          "distance": 11.81,
+          "demand": 31
+        },
+        {
+          "customer_id": "C029",
+          "branch_id": "B05",
+          "distance": 5.24,
+          "demand": 46
+        },
+        {
+          "customer_id": "C030",
+          "branch_id": "B05",
+          "distance": 6.37,
+          "demand": 42
+        },
+        {
+          "customer_id": "C031",
+          "branch_id": "B06",
+          "distance": 9.8,
+          "demand": 29
+        },
+        {
+          "customer_id": "C032",
+          "branch_id": "B03",
+          "distance": 6.72,
+          "demand": 35
+        },
+        {
+          "customer_id": "C033",
+          "branch_id": "B01",
+          "distance": 11.24,
+          "demand": 19
+        },
+        {
+          "customer_id": "C034",
+          "branch_id": "B06",
+          "distance": 3.1,
+          "demand": 40
+        },
+        {
+          "customer_id": "C035",
+          "branch_id": "B09",
+          "distance": 16.02,
+          "demand": 31
+        },
+        {
+          "customer_id": "C036",
+          "branch_id": "B01",
+          "distance": 9.52,
+          "demand": 31
+        },
+        {
+          "customer_id": "C037",
+          "branch_id": "B09",
+          "distance": 12.16,
+          "demand": 39
+        },
+        {
+          "customer_id": "C038",
+          "branch_id": "B09",
+          "distance": 5.72,
+          "demand": 34
+        },
+        {
+          "customer_id": "C039",
+          "branch_id": "B03",
+          "distance": 14.94,
+          "demand": 14
+        },
+        {
+          "customer_id": "C040",
+          "branch_id": "B07",
+          "distance": 10.24,
+          "demand": 22
+        },
+        {
+          "customer_id": "C041",
+          "branch_id": "B01",
+          "distance": 28.3,
+          "demand": 18
+        },
+        {
+          "customer_id": "C042",
+          "branch_id": "B07",
+          "distance": 8.46,
+          "demand": 38
+        },
+        {
+          "customer_id": "C043",
+          "branch_id": "B07",
+          "distance": 16.68,
+          "demand": 13
+        },
+        {
+          "customer_id": "C044",
+          "branch_id": "B03",
+          "distance": 7.4,
+          "demand": 19
+        },
+        {
+          "customer_id": "C045",
+          "branch_id": "B01",
+          "distance": 3.88,
+          "demand": 33
+        },
+        {
+          "customer_id": "C046",
+          "branch_id": "B09",
+          "distance": 9.16,
+          "demand": 37
+        },
+        {
+          "customer_id": "C047",
+          "branch_id": "B05",
+          "distance": 7.3,
+          "demand": 30
+        },
+        {
+          "customer_id": "C048",
+          "branch_id": "B09",
+          "distance": 14.82,
+          "demand": 42
+        },
+        {
+          "customer_id": "C049",
+          "branch_id": "B07",
+          "distance": 17.1,
+          "demand": 45
+        },
+        {
+          "customer_id": "C050",
+          "branch_id": "B07",
+          "distance": 10.81,
+          "demand": 16
+        },
+        {
+          "customer_id": "C051",
+          "branch_id": "B07",
+          "distance": 8.38,
+          "demand": 46
+        },
+        {
+          "customer_id": "C052",
+          "branch_id": "B01",
+          "distance": 9.47,
+          "demand": 34
+        },
+        {
+          "customer_id": "C053",
+          "branch_id": "B03",
+          "distance": 22.01,
+          "demand": 34
+        },
+        {
+          "customer_id": "C054",
+          "branch_id": "B05",
+          "distance": 12.49,
+          "demand": 15
+        },
+        {
+          "customer_id": "C055",
+          "branch_id": "B06",
+          "distance": 2.73,
+          "demand": 34
+        },
+        {
+          "customer_id": "C056",
+          "branch_id": "B01",
+          "distance": 1.51,
+          "demand": 38
+        },
+        {
+          "customer_id": "C057",
+          "branch_id": "B05",
+          "distance": 6.0,
+          "demand": 32
+        },
+        {
+          "customer_id": "C058",
+          "branch_id": "B01",
+          "distance": 11.57,
+          "demand": 15
+        },
+        {
+          "customer_id": "C059",
+          "branch_id": "B07",
+          "distance": 9.52,
+          "demand": 30
+        },
+        {
+          "customer_id": "C060",
+          "branch_id": "B07",
+          "distance": 15.78,
+          "demand": 45
+        },
+        {
+          "customer_id": "C061",
+          "branch_id": "B09",
+          "distance": 2.63,
+          "demand": 38
+        },
+        {
+          "customer_id": "C062",
+          "branch_id": "B07",
+          "distance": 13.66,
+          "demand": 16
+        },
+        {
+          "customer_id": "C063",
+          "branch_id": "B03",
+          "distance": 7.55,
+          "demand": 46
+        },
+        {
+          "customer_id": "C064",
+          "branch_id": "B09",
+          "distance": 13.55,
+          "demand": 46
+        },
+        {
+          "customer_id": "C065",
+          "branch_id": "B05",
+          "distance": 10.08,
+          "demand": 18
+        },
+        {
+          "customer_id": "C066",
+          "branch_id": "B03",
+          "distance": 15.41,
+          "demand": 40
+        },
+        {
+          "customer_id": "C067",
+          "branch_id": "B09",
+          "distance": 14.73,
+          "demand": 26
+        },
+        {
+          "customer_id": "C068",
+          "branch_id": "B03",
+          "distance": 10.5,
+          "demand": 33
+        },
+        {
+          "customer_id": "C069",
+          "branch_id": "B01",
+          "distance": 11.36,
+          "demand": 28
+        },
+        {
+          "customer_id": "C070",
+          "branch_id": "B05",
+          "distance": 9.57,
+          "demand": 40
+        },
+        {
+          "customer_id": "C071",
+          "branch_id": "B07",
+          "distance": 2.05,
+          "demand": 47
+        },
+        {
+          "customer_id": "C072",
+          "branch_id": "B01",
+          "distance": 11.99,
+          "demand": 40
+        },
+        {
+          "customer_id": "C073",
+          "branch_id": "B06",
+          "distance": 7.25,
+          "demand": 45
+        },
+        {
+          "customer_id": "C074",
+          "branch_id": "B01",
+          "distance": 15.49,
+          "demand": 46
+        },
+        {
+          "customer_id": "C075",
+          "branch_id": "B07",
+          "distance": 9.83,
+          "demand": 15
+        },
+        {
+          "customer_id": "C076",
+          "branch_id": "B05",
+          "distance": 3.56,
+          "demand": 21
+        },
+        {
+          "customer_id": "C077",
+          "branch_id": "B03",
+          "distance": 16.49,
+          "demand": 37
+        },
+        {
+          "customer_id": "C078",
+          "branch_id": "B03",
+          "distance": 6.52,
+          "demand": 33
+        },
+        {
+          "customer_id": "C079",
+          "branch_id": "B05",
+          "distance": 10.59,
+          "demand": 13
+        },
+        {
+          "customer_id": "C080",
+          "branch_id": "B07",
+          "distance": 14.9,
+          "demand": 15
+        },
+        {
+          "customer_id": "C081",
+          "branch_id": "B09",
+          "distance": 6.06,
+          "demand": 30
+        },
+        {
+          "customer_id": "C082",
+          "branch_id": "B05",
+          "distance": 4.57,
+          "demand": 34
+        },
+        {
+          "customer_id": "C083",
+          "branch_id": "B01",
+          "distance": 10.8,
+          "demand": 18
+        },
+        {
+          "customer_id": "C084",
+          "branch_id": "B09",
+          "distance": 2.09,
+          "demand": 18
+        },
+        {
+          "customer_id": "C085",
+          "branch_id": "B07",
+          "distance": 28.39,
+          "demand": 16
+        },
+        {
+          "customer_id": "C086",
+          "branch_id": "B07",
+          "distance": 5.27,
+          "demand": 32
+        },
+        {
+          "customer_id": "C087",
+          "branch_id": "B01",
+          "distance": 12.05,
+          "demand": 12
+        },
+        {
+          "customer_id": "C088",
+          "branch_id": "B03",
+          "distance": 9.48,
+          "demand": 32
+        },
+        {
+          "customer_id": "C089",
+          "branch_id": "B07",
+          "distance": 5.51,
+          "demand": 29
+        },
+        {
+          "customer_id": "C090",
+          "branch_id": "B09",
+          "distance": 18.3,
+          "demand": 28
+        },
+        {
+          "customer_id": "C091",
+          "branch_id": "B05",
+          "distance": 5.62,
+          "demand": 36
+        },
+        {
+          "customer_id": "C092",
+          "branch_id": "B09",
+          "distance": 7.49,
+          "demand": 30
+        },
+        {
+          "customer_id": "C093",
+          "branch_id": "B06",
+          "distance": 7.59,
+          "demand": 38
+        },
+        {
+          "customer_id": "C094",
+          "branch_id": "B03",
+          "distance": 23.91,
+          "demand": 39
+        },
+        {
+          "customer_id": "C095",
+          "branch_id": "B09",
+          "distance": 18.18,
+          "demand": 45
+        },
+        {
+          "customer_id": "C096",
+          "branch_id": "B03",
+          "distance": 26.81,
+          "demand": 40
+        },
+        {
+          "customer_id": "C097",
+          "branch_id": "B03",
+          "distance": 1.44,
+          "demand": 30
+        },
+        {
+          "customer_id": "C098",
+          "branch_id": "B07",
+          "distance": 17.87,
+          "demand": 29
+        },
+        {
+          "customer_id": "C099",
+          "branch_id": "B07",
+          "distance": 8.61,
+          "demand": 20
+        },
+        {
+          "customer_id": "C100",
+          "branch_id": "B01",
+          "distance": 7.08,
+          "demand": 33
+        },
+        {
+          "customer_id": "C101",
+          "branch_id": "B09",
+          "distance": 11.75,
+          "demand": 17
+        },
+        {
+          "customer_id": "C102",
+          "branch_id": "B01",
+          "distance": 3.26,
+          "demand": 45
+        },
+        {
+          "customer_id": "C103",
+          "branch_id": "B09",
+          "distance": 5.11,
+          "demand": 42
+        },
+        {
+          "customer_id": "C104",
+          "branch_id": "B01",
+          "distance": 9.7,
+          "demand": 16
+        },
+        {
+          "customer_id": "C105",
+          "branch_id": "B07",
+          "distance": 5.99,
+          "demand": 40
+        },
+        {
+          "customer_id": "C106",
+          "branch_id": "B07",
+          "distance": 3.16,
+          "demand": 16
+        },
+        {
+          "customer_id": "C107",
+          "branch_id": "B07",
+          "distance": 6.25,
+          "demand": 37
+        },
+        {
+          "customer_id": "C108",
+          "branch_id": "B07",
+          "distance": 19.82,
+          "demand": 15
+        },
+        {
+          "customer_id": "C109",
+          "branch_id": "B06",
+          "distance": 6.02,
+          "demand": 29
+        },
+        {
+          "customer_id": "C110",
+          "branch_id": "B07",
+          "distance": 8.71,
+          "demand": 35
+        },
+        {
+          "customer_id": "C111",
+          "branch_id": "B03",
+          "distance": 12.12,
+          "demand": 38
+        },
+        {
+          "customer_id": "C112",
+          "branch_id": "B07",
+          "distance": 14.2,
+          "demand": 27
+        },
+        {
+          "customer_id": "C113",
+          "branch_id": "B06",
+          "distance": 2.14,
+          "demand": 45
+        },
+        {
+          "customer_id": "C114",
+          "branch_id": "B05",
+          "distance": 5.8,
+          "demand": 39
+        },
+        {
+          "customer_id": "C115",
+          "branch_id": "B05",
+          "distance": 6.7,
+          "demand": 19
+        },
+        {
+          "customer_id": "C116",
+          "branch_id": "B05",
+          "distance": 1.89,
+          "demand": 36
+        },
+        {
+          "customer_id": "C117",
+          "branch_id": "B01",
+          "distance": 0.33,
+          "demand": 38
+        },
+        {
+          "customer_id": "C118",
+          "branch_id": "B09",
+          "distance": 15.49,
+          "demand": 24
+        },
+        {
+          "customer_id": "C119",
+          "branch_id": "B03",
+          "distance": 0.5,
+          "demand": 38
+        },
+        {
+          "customer_id": "C120",
+          "branch_id": "B01",
+          "distance": 6.14,
+          "demand": 44
+        }
+      ],
+      "branch_utilization": [
+        {
+          "branch_id": "B01",
+          "name": "Northgate",
+          "opened": true,
+          "fixed_cost": 6978.0,
+          "capacity": 1430,
+          "assigned_demand": 648,
+          "utilization_pct": 45.3
+        },
+        {
+          "branch_id": "B02",
+          "name": "Westside Hub",
+          "opened": false,
+          "fixed_cost": 6792.0,
+          "capacity": 1023,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        },
+        {
+          "branch_id": "B03",
+          "name": "Northeast Plaza",
+          "opened": true,
+          "fixed_cost": 6357.0,
+          "capacity": 993,
+          "assigned_demand": 582,
+          "utilization_pct": 58.6
+        },
+        {
+          "branch_id": "B04",
+          "name": "Highland Park",
+          "opened": false,
+          "fixed_cost": 5119.0,
+          "capacity": 1418,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        },
+        {
+          "branch_id": "B05",
+          "name": "Southpoint",
+          "opened": true,
+          "fixed_cost": 6903.0,
+          "capacity": 1227,
+          "assigned_demand": 536,
+          "utilization_pct": 43.7
+        },
+        {
+          "branch_id": "B06",
+          "name": "Riverbend",
+          "opened": true,
+          "fixed_cost": 5438.0,
+          "capacity": 1168,
+          "assigned_demand": 444,
+          "utilization_pct": 38.0
+        },
+        {
+          "branch_id": "B07",
+          "name": "Eastgate",
+          "opened": true,
+          "fixed_cost": 6009.0,
+          "capacity": 1318,
+          "assigned_demand": 883,
+          "utilization_pct": 67.0
+        },
+        {
+          "branch_id": "B08",
+          "name": "Harbor View",
+          "opened": false,
+          "fixed_cost": 5269.0,
+          "capacity": 1141,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        },
+        {
+          "branch_id": "B09",
+          "name": "Midtown Central",
+          "opened": true,
+          "fixed_cost": 5264.0,
+          "capacity": 1013,
+          "assigned_demand": 599,
+          "utilization_pct": 59.1
+        },
+        {
+          "branch_id": "B10",
+          "name": "Crossroads",
+          "opened": false,
+          "fixed_cost": 4735.0,
+          "capacity": 1314,
+          "assigned_demand": 0,
+          "utilization_pct": 0.0
+        }
+      ]
+    }
+  }
+}

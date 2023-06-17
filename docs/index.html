@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Branch Network Optimizer | ISYE 6501 Showcase</title>
+  <meta name="description" content="Interactive K-Means customer segmentation and HiGHS MILP capacitated branch network optimizer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved) document.documentElement.setAttribute('data-theme', saved);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <div class="brand-group">
+        <a class="back-link" href="https://amirthaganeshp.github.io/">← Portfolio</a>
+        <span class="sep">/</span>
+        <span class="brand-title">Branch Network Optimizer</span>
+      </div>
+      <div class="top-actions">
+        <a class="btn-outline" href="https://github.com/amirthaganeshp/branch-network-optimizer" target="_blank" rel="noopener">GitHub Repo →</a>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Georgia Tech ISYE 6501 Refactored · K-Means + HiGHS MILP</p>
+      <h1>Customer Segmentation &amp; Branch Network Optimizer</h1>
+      <p class="lead">
+        Combines <strong>K-Means clustering</strong> across 120 demand nodes with a <strong>capacitated Mixed-Integer Linear Program</strong> (`scipy.optimize.milp`) to minimize fixed opening + distance-weighted service costs across 10 candidate sites.
+      </p>
+      <div id="kpiGrid" class="kpi-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="section panel">
+      <div class="sec-head row-between">
+        <div>
+          <h2>Interactive Branch Network &amp; Assignment Map</h2>
+          <p>Switch branch budget (3–6 sites) or click any branch marker/row to inspect its served customers and capacity load.</p>
+        </div>
+        <div class="controls-row">
+          <div id="budgetButtons" class="seg-buttons" role="group" aria-label="Max Open Branches"></div>
+          <label class="check-label"><input id="toggleLines" type="checkbox" checked> Show Assignment Links</label>
+        </div>
+      </div>
+
+      <div class="map-shell">
+        <div id="networkMap" class="network-map"></div>
+        <aside id="branchInspector" class="inspector">
+          <h3>Network Summary</h3>
+          <p class="muted">Click any opened branch triangle on the map or a row below to highlight its customer catchment area.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section two-col">
+      <div class="panel">
+        <div class="sec-head">
+          <h2>K-Means Elbow &amp; Silhouette Diagnostics</h2>
+          <p>Comparing inertia and silhouette score across k = 2..8 customer segments.</p>
+        </div>
+        <div id="elbowChart" class="chart-wrap"></div>
+      </div>
+
+      <div class="panel">
+        <div class="sec-head">
+          <h2>Scenario Cost Tradeoff (3–6 Branches)</h2>
+          <p>Fixed opening cost rises while distance-weighted transport cost drops as more branches open.</p>
+        </div>
+        <div id="costBars" class="bars-list"></div>
+      </div>
+    </section>
+
+    <section class="section panel">
+      <div class="sec-head">
+        <h2>Branch Utilization &amp; Capacity Table</h2>
+        <p>Click any row to spotlight that branch on the map above.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Branch</th>
+              <th>Site Name</th>
+              <th>Status</th>
+              <th class="num">Fixed Cost</th>
+              <th class="num">Assigned Demand</th>
+              <th class="num">Capacity</th>
+              <th class="num">Utilization</th>
+            </tr>
+          </thead>
+          <tbody id="branchTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>Built from <a href="https://github.com/amirthaganeshp/branch-network-optimizer" target="_blank" rel="noopener">branch-network-optimizer</a> · Amirtha Ganesh Pugazhendhi</span>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
